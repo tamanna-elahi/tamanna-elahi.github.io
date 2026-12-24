@@ -1,0 +1,498 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional portfolio of Tamanna Tasnim Elahi, Multimedia Reporter, Newsroom Editor, Presenter and Content Creator.">
+<title>Tamanna Tasnim Elahi | Professional Portfolio</title>
+
+<style>
+:root {
+  --navy: #10243a;
+  --teal: #168b87;
+  --light: #f4f7f8;
+  --text: #293746;
+  --muted: #718096;
+  --white: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+nav {
+  background: var(--navy);
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo { color: white; font-weight: bold; font-size: 19px; }
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 13px;
+}
+
+nav a:hover { color: #63d4c9; }
+
+.hero {
+  background: var(--navy);
+  color: white;
+  padding: 95px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
+}
+
+.hero-content { max-width: 720px; }
+
+.hero .tag {
+  color: #63d4c9;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 60px);
+  line-height: 1.15;
+  margin: 20px 0;
+}
+
+.hero h2 {
+  font-size: 18px;
+  font-weight: normal;
+  color: #c7d5e2;
+}
+
+.hero p {
+  margin-top: 22px;
+  color: #d5e0e9;
+  max-width: 650px;
+}
+
+.profile {
+  width: 230px;
+  height: 280px;
+  border: 4px solid #168b87;
+  border-radius: 8px;
+  object-fit: cover;
+  background: #253d52;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 25px;
+  background: var(--teal);
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 75px 8%;
+  scroll-margin-top: 75px;
+}
+
+section:nth-child(even) { background: white; }
+
+.section-title {
+  color: var(--navy);
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  color: var(--muted);
+  margin-bottom: 32px;
+}
+
+.about { max-width: 850px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #e4eaef;
+  box-shadow: 0 4px 15px rgba(20,40,60,.04);
+}
+
+.card h3 { color: var(--navy); margin-bottom: 8px; }
+.card .date { color: var(--teal); font-size: 13px; font-weight: bold; }
+.card p { color: var(--muted); font-size: 14px; margin-top: 8px; }
+
+.work-card {
+  background: #f4f7f8;
+  padding: 25px;
+  border-radius: 8px;
+  border-left: 4px solid var(--teal);
+}
+
+.work-card h3 { color: var(--navy); margin-bottom: 8px; }
+
+.work-card a {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--teal);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.work-card a:hover { text-decoration: underline; }
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill {
+  background: #e5f2f1;
+  color: #176d69;
+  padding: 9px 16px;
+  border-radius: 25px;
+  font-size: 14px;
+}
+
+footer {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+footer a { color: #63d4c9; text-decoration: none; }
+
+@media(max-width: 700px) {
+  nav { justify-content: center; }
+  nav a { margin: 5px 8px; }
+  .hero { flex-direction: column-reverse; text-align: center; padding: 60px 7%; }
+  .profile { width: 180px; height: 220px; }
+  section { padding: 55px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">TTE | Portfolio</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#work">My Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="tag">PROFESSIONAL PORTFOLIO</div>
+    <h1>Tamanna Tasnim Elahi</h1>
+    <h2>Multimedia Reporter | Newsroom Editor | Presenter | Content Creator</h2>
+    <p>
+      A media professional passionate about journalism, digital storytelling,
+      reporting, newsroom editing and creating engaging audience-focused content.
+    </p>
+    <a href="#work" class="button">Explore My Work →</a>
+  </div>
+
+  <img class="profile" src="assets/profile.jpg"
+       alt="Tamanna Tasnim Elahi profile photograph">
+</header>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <p class="section-subtitle">My professional profile</p>
+  <div class="about">
+    Media professional with experience in newsroom editing, reporting and
+    presentation, supported by a background in content writing, translation,
+    project coordination and visual production.
+
+    Interested in multimedia journalism, digital storytelling and producing
+    engaging, audience-focused content.
+  </div>
+</section>
+
+<section id="experience">
+  <h2 class="section-title">Professional Experience</h2>
+  <p class="section-subtitle">My professional journey</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="date">DECEMBER 2025 – PRESENT</div>
+      <h3>Newsroom Editor, Reporter and Presenter</h3>
+      <p>Dinkal Digital</p>
+    </div>
+
+    <div class="card">
+      <div class="date">DECEMBER 2024 – JUNE 2025</div>
+      <h3>Newsroom Editor</h3>
+      <p>ATV USA</p>
+    </div>
+
+    <div class="card">
+      <div class="date">FEBRUARY 2023 – NOVEMBER 2023</div>
+      <h3>Administrative Officer</h3>
+      <p>Build Asia (Construction Management Company)</p>
+    </div>
+
+    <div class="card">
+      <div class="date">AUGUST 2021 – SEPTEMBER 2022</div>
+      <h3>Project Coordinator</h3>
+      <p>Consumer Culture of Dhaka – A Visual Production of Praxis</p>
+    </div>
+
+    <div class="card">
+      <div class="date">JANUARY 2021 – NOVEMBER 2023</div>
+      <h3>Part-time Teacher</h3>
+      <p>D. A. Joyen Uddin Cadet Academy, Chatmohar, Pabna</p>
+    </div>
+
+    <div class="card">
+      <div class="date">JANUARY 2016 – MARCH 2022</div>
+      <h3>Content Writer (Freelancer)</h3>
+      <p>Freelance</p>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <h2 class="section-title">My Work & Portfolio</h2>
+  <p class="section-subtitle">
+    A selection of newsroom, reporting, presentation and creative work.
+  </p>
+
+  <h3 style="margin-bottom:20px;color:#10243a;">
+    Multimedia Content & Production
+  </h3>
+  <div class="grid">
+    <div class="work-card">
+      <h3>Multimedia Content 01</h3>
+      <p>জাতিসংঘের সাধারণ পরিষদের ৮১তম অধিবেশনের সভাপতির দায়িত্ব ও মর্যাদা</p>
+      <a href="#contact">Video link coming soon</a>
+    </div>
+    <div class="work-card">
+      <h3>Multimedia Content 02</h3>
+      <p>সংসদীয় কমিটির কাজ কি?</p>
+      <a href="#contact">Video link coming soon</a>
+    </div>
+    <div class="work-card">
+      <h3>Multimedia Content 03</h3>
+      <p>স্থূল শরীর আর গন্ধ শুঁকে মানুষকে কামড়ায় মশা</p>
+      <a href="#contact">Video link coming soon</a>
+    </div>
+    <div class="work-card">
+      <h3>Multimedia Content 04</h3>
+      <p>বুশকে জুতো ছুড়ে প্রতিবাদের প্রতীক হয়ে ওঠা মুনতাজার আল জাইদি</p>
+      <a href="#contact">Video link coming soon</a>
+    </div>
+    <div class="work-card">
+      <h3>Multimedia Content 05</h3>
+      <p>যে কারণে নারীর রোগ ধরা পড়ে দেরিতে</p>
+      <a href="#contact">Video link coming soon</a>
+    </div>
+  </div>
+
+  <h3 style="margin:45px 0 20px;color:#10243a;">News Package Content</h3>
+  <div class="grid">
+    <div class="work-card">
+      <h3>News Package 01</h3>
+      <p>পৃথিবীর পথে আর্টেমিস টু: চন্দ্র জয়ের নতুন যুগ</p>
+      <a href="#contact">Video link coming soon</a>
+    </div>
+    <div class="work-card">
+      <h3>News Package 02</h3>
+      <p>৮৩ বিলিয়ন ডলার খরচ করেও কেন নিরাপদ নয় সৌদি আরব?</p>
+      <a href="#contact">Video link coming soon</a>
+    </div>
+    <div class="work-card">
+      <h3>News Package 03</h3>
+      <p>অপরাধীর পাশে কেন আলেম সমাজের একাংশ?</p>
+      <a href="#contact">Video link coming soon</a>
+    </div>
+    <div class="work-card">
+      <h3>News Package 04</h3>
+      <p>বিরোধীদলকে গঠনমূলক বিরোধিতা করার আহ্বান প্রধানমন্ত্রীর</p>
+      <a href="#contact">Video link coming soon</a>
+    </div>
+    <div class="work-card">
+      <h3>News Package 05</h3>
+      <p>কোনো রোগীই যেন চিকিৎসার বাইরে না থাকে</p>
+      <a href="#contact">Video link coming soon</a>
+    </div>
+    <div class="work-card">
+      <h3>News Package 06</h3>
+      <p>গ্রাম পুলিশের বেতন-ভাতা ও অবসর সুবিধা বাড়ানোর ঘোষণা</p>
+      <a href="#contact">Video link coming soon</a>
+    </div>
+    <div class="work-card">
+      <h3>News Package 07</h3>
+      <p>বিদ্যুতের চাহিদা মেটাতে ছাদে সোলার: কর সুবিধা ও ঋণের সুযোগ</p>
+      <a href="#contact">Video link coming soon</a>
+    </div>
+  </div>
+
+  <h3 style="margin:45px 0 20px;color:#10243a;">OOV Reporting</h3>
+  <div class="grid">
+    <div class="work-card">
+      <h3>OOV Reporting 01</h3>
+      <p>আগের সূচিতে ফিরল সরকারি অফিস</p>
+      <a href="#contact">Video link coming soon</a>
+    </div>
+    <div class="work-card">
+      <h3>OOV Reporting 02</h3>
+      <p>তিন বাহিনীর প্রশিক্ষণ মহড়া পরিদর্শনে স্বর্ণদ্বীপে পৌঁছেছেন প্রধানমন্ত্রী</p>
+      <a href="#contact">Video link coming soon</a>
+    </div>
+    <div class="work-card">
+      <h3>OOV Reporting 03</h3>
+      <p>জিয়াউল আহসানের গুম-খুনের মামলার রায় যেকোনো দিন</p>
+      <a href="#contact">Video link coming soon</a>
+    </div>
+    <div class="work-card">
+      <h3>OOV Reporting 04</h3>
+      <p>সশস্ত্র বাহিনী দিবসে শিখা অনির্বাণে রাষ্ট্রপতির পুষ্পস্তবক অর্পণ</p>
+      <a href="#contact">Video link coming soon</a>
+    </div>
+  </div>
+
+  <h3 style="margin:45px 0 20px;color:#10243a;">News Scripts</h3>
+  <div class="grid">
+    <div class="work-card">
+      <h3>Script 01</h3>
+      <p>BAFTA Film Awards – PKG</p>
+      <a href="#contact">Document link coming soon</a>
+    </div>
+    <div class="work-card">
+      <h3>Script 02</h3>
+      <p>Berlin Festival – PKG</p>
+      <a href="#contact">Document link coming soon</a>
+    </div>
+    <div class="work-card">
+      <h3>Script 03</h3>
+      <p>Pratul Mukhopadhyay – PKG</p>
+      <a href="#contact">Document link coming soon</a>
+    </div>
+    <div class="work-card">
+      <h3>Script 04</h3>
+      <p>Ne Zha 2 – PKG</p>
+      <a href="#contact">Document link coming soon</a>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Skills & Expertise</h2>
+  <p class="section-subtitle">Professional and technical capabilities</p>
+  <div class="skills">
+    <span class="skill">Creative & Academic Writing</span>
+    <span class="skill">Report Writing</span>
+    <span class="skill">Project Documentation</span>
+    <span class="skill">Translation & Transcription</span>
+    <span class="skill">Photography</span>
+    <span class="skill">Video Editing</span>
+    <span class="skill">Data Analysis</span>
+    <span class="skill">Research Support</span>
+    <span class="skill">Event Coordination</span>
+    <span class="skill">Adobe Premiere Pro</span>
+    <span class="skill">After Effects</span>
+    <span class="skill">Canva</span>
+    <span class="skill">WordPress</span>
+    <span class="skill">MS Word & Excel</span>
+    <span class="skill">Google Workspace</span>
+    <span class="skill">Kobo Toolbox</span>
+    <span class="skill">SurveyCTO</span>
+    <span class="skill">Dovetail</span>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <p class="section-subtitle">Academic qualifications</p>
+  <div class="grid">
+    <div class="card">
+      <h3>BA in English</h3>
+      <p>Dhaka City College, National University</p>
+      <p>Graduated 2022</p>
+    </div>
+    <div class="card">
+      <h3>Higher Secondary Certificate (Science)</h3>
+      <p>Chatmohar Degree College, Pabna</p>
+      <p>2015</p>
+    </div>
+    <div class="card">
+      <h3>Secondary School Certificate (Science)</h3>
+      <p>Chatmohar Pilot Girls High School, Pabna</p>
+      <p>2012</p>
+    </div>
+  </div>
+</section>
+
+<section id="additional">
+  <h2 class="section-title">Training & Activities</h2>
+  <p class="section-subtitle">Workshops, learning and community involvement</p>
+  <div class="card">
+    <p>Photo Talk with Hasan Saifuddin Chandan, MAP (February 2024).</p>
+    <p>Photo Talk with Mahmud Rahman, MAP (January 2024).</p>
+    <p>1st International Bilingual Webinar on Tribal Lifestyle, Literature-Culture Anthropology (2020–2021).</p>
+    <p>International Workshop at Dhaka Translation Academy (2021–2022).</p>
+    <p>Bharatanatyam training at Indira Gandhi Cultural Centre and Arthy Ahmed Dance Academy.</p>
+    <p>Inter-school debate participation and Bengali poetry recitation.</p>
+  </div>
+
+  <h3 style="margin:35px 0 15px;color:#10243a;">Volunteer Experience</h3>
+  <div class="card">
+    <p>DCC Blood Bank volunteer and blood donor (since 2015).</p>
+    <p>Organizing Committee Member, DCC Blood Bank (2016–present).</p>
+    <p>Feeding Global (2018–2019).</p>
+    <p>Founder and President, Foundation Koutuhol (2015–2018).</p>
+    <p>Bangladesh Girl Guides Association (2008–2012).</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Let's Connect</h2>
+  <p class="section-subtitle">Get in touch for professional opportunities and collaboration.</p>
+  <div class="card">
+    <h3>Tamanna Tasnim Elahi</h3>
+    <p>Dhaka, Bangladesh</p>
+    <p>Email: <a href="mailto:kttelahi@gmail.com">kttelahi@gmail.com</a></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Tamanna Tasnim Elahi | Professional Portfolio</p>
+  <p>Multimedia Journalism • Digital Storytelling • Creative Production</p>
+</footer>
+
+</body>
+</html>
