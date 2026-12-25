@@ -91,11 +91,13 @@ nav a:hover { color: #63d4c9; }
 
 .profile {
   width: 230px;
-  height: 280px;
+  height: auto;
+  max-width: 100%;
   border: 4px solid #168b87;
   border-radius: 8px;
-  object-fit: cover;
+  object-fit: contain;
   background: #253d52;
+  display: block;
 }
 
 .button {
@@ -193,7 +195,10 @@ footer a { color: #63d4c9; text-decoration: none; }
   nav { justify-content: center; }
   nav a { margin: 5px 8px; }
   .hero { flex-direction: column-reverse; text-align: center; padding: 60px 7%; }
-  .profile { width: 180px; height: 220px; }
+  .profile {
+  width: 180px;
+  height: auto;
+}
   section { padding: 55px 6%; }
 }
   .news-grid {
@@ -236,8 +241,8 @@ footer a { color: #63d4c9; text-decoration: none; }
     <a href="#work" class="button">Explore My Work →</a>
   </div>
 
-  <img class="profile" src="assets/profile.jpg"
-       alt="Tamanna Tasnim Elahi profile photograph">
+  <img class="profile" src="assets/profile.png"
+     alt="Tamanna Tasnim Elahi profile photograph">
 </header>
 
 <section id="about">
